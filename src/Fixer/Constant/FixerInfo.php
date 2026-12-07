@@ -26,5 +26,5 @@ final class FixerInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'December 6 2026 11:59:35 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 7 2026 15:35:58 MST';
 }
