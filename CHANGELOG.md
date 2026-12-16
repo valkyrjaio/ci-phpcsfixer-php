@@ -1,6 +1,11 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/phpcsfixer/compare/v26.4.108...26.x)
+## [Unreleased](https://github.com/valkyrjaio/phpcsfixer/compare/v26.4.109...26.x)
+
+## [v26.4.109](https://github.com/valkyrjaio/phpcsfixer/compare/v26.4.108...v26.4.109) - 2026-12-16
+
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpcsfixer-php/pull/431
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpcsfixer-php/pull/433
 
 ## [v26.4.108](https://github.com/valkyrjaio/phpcsfixer/compare/v26.4.107...v26.4.108) - 2026-12-15
 
