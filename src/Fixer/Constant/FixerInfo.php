@@ -19,12 +19,12 @@ final class FixerInfo
      *
      * @var non-empty-string
      */
-    public const string VERSION = '26.4.109';
+    public const string VERSION = '26.4.110';
 
     /**
      * The Fixer package version build datetime.
      *
      * @var non-empty-string
      */
-    public const string VERSION_BUILD_DATE_TIME = 'December 16 2026 13:07:27 MST';
+    public const string VERSION_BUILD_DATE_TIME = 'December 17 2026 10:01:29 MST';
 }
