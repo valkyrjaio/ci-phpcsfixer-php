@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e04cfc98b9272f3d4f602882826d5f81",
+    "content-hash": "89e3099a80dd39f3a7b69366294cb2a2",
     "packages": [
         {
             "name": "clue/ndjson-react",
