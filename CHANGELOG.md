@@ -1,6 +1,14 @@
 # Release Notes for 26.x
 
-## [Unreleased](https://github.com/valkyrjaio/phpcsfixer/compare/v26.4.122...26.x)
+## [Unreleased](https://github.com/valkyrjaio/phpcsfixer/compare/v26.4.123...26.x)
+
+## [v26.4.123](https://github.com/valkyrjaio/phpcsfixer/compare/v26.4.122...v26.4.123) - 2027-01-02
+
+* [Workflow] ci: Update .github workflow refs to v26.32.1 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpcsfixer-php/pull/473
+* [Workflow] ci: Update .github workflow refs to v26.33.0 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpcsfixer-php/pull/475
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpcsfixer-php/pull/478
+* [Workflow] ci: Update .github workflow refs to v26.33.1 by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpcsfixer-php/pull/480
+* [Dependency] build: Update composer dependencies by [@valkyrja-volundr](https://github.com/valkyrja-volundr)[bot] in https://github.com/valkyrjaio/ci-phpcsfixer-php/pull/479
 
 ## [v26.4.122](https://github.com/valkyrjaio/phpcsfixer/compare/v26.4.121...v26.4.122) - 2027-01-01
 
